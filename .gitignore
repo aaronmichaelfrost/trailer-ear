@@ -1,0 +1,18 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# your own cues and analysis outputs (large, often licensed)
+/cues/
+/out/
+/synth_cue/
+work/
+
+# the example's stems: examples/build_example.py renders them again (only the mix is kept, the player plays it)
+examples/synth_cue/drums.wav
+examples/synth_cue/bass.wav
+examples/synth_cue/vocals.wav
+examples/synth_cue/other.wav

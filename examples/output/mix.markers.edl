@@ -1,0 +1,116 @@
+TITLE: trailer_ear song map
+FCM: NON-DROP FRAME
+
+001  001      V     C        01:00:00:00 01:00:00:01 01:00:00:00 01:00:00:01  
+ |C:ResolveColorGreen |M:COLD_OPEN (intro) - energy 0.31 rising; shots 2.0-4.0s; |D:192
+
+002  001      V     C        01:00:08:00 01:00:08:01 01:00:08:00 01:00:08:01  
+ |C:ResolveColorGreen |M:FRONT_END (verse) - energy 0.53 flat; shots 2.0-4.0s; |D:192
+
+003  001      V     C        01:00:08:00 01:00:08:01 01:00:08:00 01:00:08:01  
+ |C:ResolveColorCyan |M:other in -  |D:1
+
+004  001      V     C        01:00:16:00 01:00:16:01 01:00:16:00 01:00:16:01  
+ |C:ResolveColorGreen |M:BUILD (bridge) - energy 0.90 rising; shots 0.5-1.0s; |D:192
+
+005  001      V     C        01:00:16:00 01:00:16:01 01:00:16:00 01:00:16:01  
+ |C:ResolveColorCyan |M:drums in -  |D:1
+
+006  001      V     C        01:00:16:00 01:00:16:01 01:00:16:00 01:00:16:01  
+ |C:ResolveColorCyan |M:bass in -  |D:1
+
+007  001      V     C        01:00:16:00 01:00:16:01 01:00:16:00 01:00:16:01  
+ |C:ResolveColorPink |M:$ drums_in - pulse arrives: switch from mood to momentum |D:1
+
+008  001      V     C        01:00:16:01 01:00:16:02 01:00:16:01 01:00:16:02  
+ |C:ResolveColorRed |M:HIT 0.69 after-dip - strength 0.97; dip 20.4 dB |D:1
+
+009  001      V     C        01:00:16:01 01:00:16:02 01:00:16:01 01:00:16:02  
+ |C:ResolveColorPink |M:$ hit_after_silence - hit lands 20 dB above the second before it (impact 0.69): a reveal goes here |D:1
+
+010  001      V     C        01:00:21:01 01:00:21:02 01:00:21:01 01:00:21:02  
+ |C:ResolveColorYellow |M:RISER 3.0s -> section - loudness, brightness |D:71
+
+011  001      V     C        01:00:24:00 01:00:24:01 01:00:24:00 01:00:24:01  
+ |C:ResolveColorRed |M:HIT 0.46 - strength 0.70; dip 1.6 dB |D:1
+
+012  001      V     C        01:00:24:00 01:00:24:01 01:00:24:00 01:00:24:01  
+ |C:ResolveColorGreen |M:PULL_BACK (break) - energy 0.86 falling; shots 1.5-4.0s; |D:48
+
+013  001      V     C        01:00:24:00 01:00:24:01 01:00:24:00 01:00:24:01  
+ |C:ResolveColorPink |M:$ riser_release - 3.0s build in loudness, brightness releases here: start the escalation 3.0s earlier |D:1
+
+014  001      V     C        01:00:24:12 01:00:24:13 01:00:24:12 01:00:24:13  
+ |C:ResolveColorCyan |M:bass out -  |D:1
+
+015  001      V     C        01:00:24:21 01:00:24:22 01:00:24:21 01:00:24:22  
+ |C:ResolveColorBlue |M:PULL_BACK 1.1s - 15.3 dB below; remains: other |D:26
+
+016  001      V     C        01:00:24:21 01:00:24:22 01:00:24:21 01:00:24:22  
+ |C:ResolveColorPink |M:$ longest_breath - 1.1s pull_back (other remains): room for a line of VO or one SFX |D:26
+
+017  001      V     C        01:00:25:12 01:00:25:13 01:00:25:12 01:00:25:13  
+ |C:ResolveColorCyan |M:drums out -  |D:1
+
+018  001      V     C        01:00:26:00 01:00:26:01 01:00:26:00 01:00:26:01  
+ |C:ResolveColorGreen |M:BACK_END (chorus) - energy 0.87 falling; shots 0.5-1.0s; |D:240
+
+019  001      V     C        01:00:26:00 01:00:26:01 01:00:26:00 01:00:26:01  
+ |C:ResolveColorCyan |M:drums in -  |D:1
+
+020  001      V     C        01:00:26:00 01:00:26:01 01:00:26:00 01:00:26:01  
+ |C:ResolveColorCyan |M:bass in -  |D:1
+
+021  001      V     C        01:00:26:01 01:00:26:02 01:00:26:01 01:00:26:02  
+ |C:ResolveColorRed |M:HIT 0.49 after-dip - strength 0.80; dip 12.8 dB |D:1
+
+022  001      V     C        01:00:26:01 01:00:26:02 01:00:26:01 01:00:26:02  
+ |C:ResolveColorPink |M:$ hit_after_silence - hit lands 13 dB above the second before it (impact 0.49): a reveal goes here |D:1
+
+023  001      V     C        01:00:28:05 01:00:28:06 01:00:28:05 01:00:28:06  
+ |C:ResolveColorCyan |M:vocals in -  |D:1
+
+024  001      V     C        01:00:34:08 01:00:34:09 01:00:34:08 01:00:34:09  
+ |C:ResolveColorCyan |M:vocals out -  |D:1
+
+025  001      V     C        01:00:34:13 01:00:34:14 01:00:34:13 01:00:34:14  
+ |C:ResolveColorRed |M:HIT 0.43 - strength 1.00; dip 8.8 dB |D:1
+
+026  001      V     C        01:00:35:00 01:00:35:01 01:00:35:00 01:00:35:01  
+ |C:ResolveColorRed |M:HIT 0.38 - strength 0.96; dip 7.9 dB |D:1
+
+027  001      V     C        01:00:35:12 01:00:35:13 01:00:35:12 01:00:35:13  
+ |C:ResolveColorCyan |M:other out -  |D:1
+
+028  001      V     C        01:00:35:12 01:00:35:13 01:00:35:12 01:00:35:13  
+ |C:ResolveColorBlue |M:SILENCE 0.5s - 96.3 dB below; remains: nothing |D:12
+
+029  001      V     C        01:00:35:15 01:00:35:16 01:00:35:15 01:00:35:16  
+ |C:ResolveColorCyan |M:drums out -  |D:1
+
+030  001      V     C        01:00:36:00 01:00:36:01 01:00:36:00 01:00:36:01  
+ |C:ResolveColorGreen |M:TAIL (outro) - energy 0.28 falling; shots 3.0-8.0s; |D:144
+
+031  001      V     C        01:00:36:00 01:00:36:01 01:00:36:00 01:00:36:01  
+ |C:ResolveColorCyan |M:drums in -  |D:1
+
+032  001      V     C        01:00:36:00 01:00:36:01 01:00:36:00 01:00:36:01  
+ |C:ResolveColorCyan |M:bass out -  |D:1
+
+033  001      V     C        01:00:36:00 01:00:36:01 01:00:36:00 01:00:36:01  
+ |C:ResolveColorCyan |M:other in -  |D:1
+
+034  001      V     C        01:00:36:00 01:00:36:01 01:00:36:00 01:00:36:01  
+ |C:ResolveColorPurple |M:BUTTON 1.00 after-dip - strength 1.00; dip 99.0 dB |D:1
+
+035  001      V     C        01:00:36:00 01:00:36:01 01:00:36:00 01:00:36:01  
+ |C:ResolveColorPink |M:$ hit_after_silence - hit lands 99 dB above the second before it (impact 1.00): a reveal goes here |D:1
+
+036  001      V     C        01:00:36:00 01:00:36:01 01:00:36:00 01:00:36:01  
+ |C:ResolveColorPink |M:$ button - final hit: land the title card on this frame |D:1
+
+037  001      V     C        01:00:37:12 01:00:37:13 01:00:37:12 01:00:37:13  
+ |C:ResolveColorCyan |M:drums out -  |D:1
+
+038  001      V     C        01:00:37:17 01:00:37:18 01:00:37:17 01:00:37:18  
+ |C:ResolveColorCyan |M:other out -  |D:1
